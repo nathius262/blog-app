@@ -10,6 +10,31 @@ const posts = [
         image:
             "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
         date: "March 10, 2025",
+        author: "Admin",
+        content: `
+      <p>
+        Building scalable web applications requires more than just choosing
+        the right framework. It demands good architecture, clear boundaries,
+        and long-term thinking.
+      </p>
+
+      <p>
+        Scalability is not about traffic alone — it’s about maintainability,
+        performance, and adaptability as your product evolves.
+      </p>
+
+      <h3>Key Principles</h3>
+      <ul>
+        <li>Separation of concerns</li>
+        <li>Simple, predictable data flow</li>
+        <li>Performance-conscious design</li>
+      </ul>
+
+      <p>
+        When these principles are applied consistently, your application
+        remains healthy even as complexity grows.
+      </p>
+    `,
     },
     {
         slug: "understanding-modern-javascript",
@@ -17,20 +42,22 @@ const posts = [
         excerpt:
             "A practical guide to modern JavaScript features and how to use them effectively.",
         image:
-            "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+            "https://images.unsplash.com/photo-1526378722443-4ad0c7b7b1b6",
         date: "March 5, 2025",
-    },
-    {
-        slug: "designing-for-the-future",
-        title: "Designing for the Future",
-        excerpt:
-            "How good design thinking helps you build products that last.",
-        image:
-            "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
-        date: "February 28, 2025",
+        author: "Admin",
+        content: `
+      <p>
+        JavaScript has evolved significantly over the years. Understanding
+        modern features helps you write clearer, safer, and more expressive code.
+      </p>
+
+      <p>
+        From ES6 modules to async/await, modern JavaScript focuses on developer
+        experience and reliability.
+      </p>
+    `,
     },
 ];
-
 export const metadata = {
     title: "Blog | My Blog App",
     description: "Read articles, insights, and stories from My Blog App",
